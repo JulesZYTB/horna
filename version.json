@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
-  "download_url": "https://github.com/JulesZYTB/horna/releases/download/v2.0.1/Horna.exe",
-  "changelog": "Version 2.0.1 Pro — Mise à jour de maintenance : mise à jour de la configuration d'accès administrateur et consolidation de la version 2.0.0 (télémétrie Supabase, panel d'administration, feature flags, système d'annonces et d'avis, sécurité renforcée)."
+  "version": "2.0.2",
+  "download_url": "https://github.com/JulesZYTB/horna/releases/download/v2.0.2/Horna.exe",
+  "changelog": "Version 2.0.2 Pro — Performance, UI/UX & Fiabilité : multi-threading réel (4T/8T/16T/32T), lecture par mmap sans allocation, écritures bufferisées (BufWriter), glisser-déposer fichiers/dossiers, raccourcis clavier (Ctrl+O, Espace, Échap), aperçu en direct des extractions, minimisation en zone de notification (System Tray), support complet Latin-1/Windows-1252, journal persistant sur disque et gestion fine des erreurs disque plein."
 }
